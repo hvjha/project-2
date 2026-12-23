@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Signup Form</title>
+    <meta name="description" content="Create your account using our signup form.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1077/1077114.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>Signup</h1>
+    </header>
+
+    <main>
+        <form id="signupForm" novalidate>
+
+            <input type="text" id="name" placeholder="Full Name"
+                aria-label="Full Name" required>
+
+            <input type="email" id="email" placeholder="Email"
+                aria-label="Email" required>
+
+            <small id="emailError" class="error"></small>
+
+            <input type="password" id="password" placeholder="Password"
+                aria-label="Password" required>
+
+            <small id="passwordError" class="error"></small>
+
+            <input type="password" id="confirmPassword"
+                placeholder="Confirm Password"
+                aria-label="Confirm Password" required>
+
+            <small id="confirmError" class="error"></small>
+
+            <input type="date" id="dob" aria-label="Date of Birth" required>
+
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="role" value="Student" required>
+                    Student
+                </label>
+
+                <label>
+                    <input type="radio" name="role" value="Employee">
+                    Employee
+                </label>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="terms" required>
+                    I agree to all the Terms and conditions
+                </label>
+            </div>
+
+            <button type="submit">Signup</button>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
